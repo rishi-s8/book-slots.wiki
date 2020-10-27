@@ -1,23 +1,20 @@
 ## **Project Requirement Specifications**
 ### **1. Project Aim**
-A web link that will be used to place an order for booking a slot of chemical. After placing the order the confirmation mail will be sent to the supervisor who is going to confirm the order whether to accept or reject it. The slot will have three states **:**  _free_,  _awaiting_  and  _booked_. If the supervisor accepts the order the slot will be  _booked_  for the corresponding user instantly if it was in  _free_  state otherwise will move to the  _awaiting_  state. User will have to make the payment to do so. Hence if user belongs to academic industry, he will be charged less otherwise will be charged high.
-
-***
-### **2. Input Data**
+A web application that will be used to place an order for booking a slot and display inventory. The users need to register with the following data:
 * Name
-* Personal e-mail ID
+* Official E-Mail ID
 * Institute name
+* Account Type (IIT Mandi / Academic / Others)
+
+The slot will have three states **:**  _free_,  _awaited_  and  _booked_. Each slot will have an associated cost, based on the account type of the user. On choosing a slot, the user needs to enter the following payment details:
 * Supervisor name
 * Supervisor e-mail ID
-* Sector (Academic or industrial)
-* Payment type.
+* Project Name
+
+On completion, the slot is moved to _awaited_. The administrator account needs to accept the booking from their dashboard, thus moving it to either _free_ or _booked_. Apart from this, the users shall be able to see the chemical inventory and prices.
 
 ***
-### **3. Action Requirement**
-1. Send a confirmation link to supervisor corresponding to each order.
-1. Wait for his confirmation.
-1. If he confirms, check the state of respective chemical slot (_free_, _awaiting_ or _booked_)
-1. If state is _free_ then move it to the _booked_ state otherwise put it in _awaiting_ state.
-1. Ask the user for payment and check for his/her sector type (academic or industrial).
-1. If he/she belongs to academic sector then get him paid less otherwise high.
+### **2. Out of Scope**
+1. Send confirmation mail to the supervisor.
+1. Implementation of a complete payment solution. (Netbanking, Cards etc.)
 ***
