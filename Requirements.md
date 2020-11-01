@@ -11,8 +11,7 @@ The slot will have three states **:**  _free_,  _awaited_  and  _booked_. Each s
 * Supervisor e-mail ID
 * Project Name
 
-On completion, the slot is moved to _awaited_. The administrator account needs to accept the booking from their dashboard, thus moving it to either _free_ or _booked_. Apart from this, the users shall be able to see the chemical inventory and prices.
-Admin should be able to view user history.
+On completion, the slot is moved to _awaited_. The administrator account needs to accept the booking from their dashboard, thus moving it to either _free_ or _booked_. Apart from this, the users shall be able to see the chemical inventory and prices. Admin should be able to view user history. Admin should be able to a common calendar for all types of bookings.
 
 ***
 ### **2. Out of Scope**
