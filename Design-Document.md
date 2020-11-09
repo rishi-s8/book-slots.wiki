@@ -44,3 +44,6 @@ By default, the Software runs on localhost `127.0.0.1:5000`. The API, `app.py`, 
 4. Import dump : `mysql -u root c4dfedBooking < c4dfedBooking.sql`
 5. Run App: `python3 app.py`.
 6. Visit `localhost`.
+
+**Note**
+The API assumes MySQL user root with no password. This can be changed in `app.py` if the MySQL installation on the machine has a password set for root. 
