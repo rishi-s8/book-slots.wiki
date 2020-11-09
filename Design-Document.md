@@ -2,7 +2,7 @@
 
 |Version   | Date |Description   |
 |---|---|---|
-|v1.0   | Nov. 8, 2020 | Initial Version  |
+|v1.0   | Nov. 9, 2020 | Initial Version  |
 
 ## **1. Introduction**
 ### _**1.1 Overview of document**_
@@ -37,4 +37,10 @@ By default, the Software runs on localhost `127.0.0.1:5000`. The API, `app.py`, 
 - There will be a cost associated with each equipment for different account types.
 - Associate `Booking ID` with the schema.
 
-##** 3. Using the 
+## **3. Getting Started**
+1. Install `Mysql`.
+2. Install Requirements : `pip3 install -r requirements.txt`.
+3. Create database: `mysqladmin -u root create c4dfedBooking`.
+4. Import dump : `mysql -u root c4dfedBooking < c4dfedBooking.sql`
+5. Run App: `python3 app.py`.
+6. Visit `localhost`.
