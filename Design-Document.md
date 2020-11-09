@@ -30,12 +30,6 @@ By default, the Software runs on localhost `127.0.0.1:5000`. The API, `app.py`, 
 - Once logged in, he has access to the list of types of equipment available for booking in the C4DFED Lab. He may choose either of those, go to the booking page and send the booking request. 
 - Now, the booking request is added to the `Bookings` table with the status `Awaited` which is only accessible to an `admin account`. Additionally, the admin can see the history of all the users. 
 
-#### _**Next Steps**_
-- Admin would have the right to change the `RequestStatus` to `Accepted` and book that time slot or `Reject` it.
-- A user will be able to see his profile.
-- A calendar to display the available slots for particular equipment on its booking page.
-- There will be a cost associated with each equipment for different account types.
-- Associate `Booking ID` with the schema.
 
 ## **3. Getting Started**
 1. Install `Mysql`.
@@ -47,3 +41,10 @@ By default, the Software runs on localhost `127.0.0.1:5000`. The API, `app.py`, 
 
 ### Note
 The API assumes MySQL user root with no password. This can be changed in `app.py` if the MySQL installation on the machine has a password set for root. 
+
+## **4. Next Steps**
+- Admin would have the right to change the `RequestStatus` to `Accepted` and book that time slot or `Reject` it.
+- A user will be able to see his profile.
+- A calendar to display the available slots for particular equipment on its booking page.
+- There will be a cost associated with each equipment for different account types.
+- Associate `Booking ID` with the schema.
