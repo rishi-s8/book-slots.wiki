@@ -44,7 +44,8 @@ The API assumes MySQL user root with no password. This can be changed in `app.py
 
 ## **4. Next Steps**
 - Admin would have the right to change the `RequestStatus` to `Accepted` and book that time slot or `Reschedule` it or `Reject` it.
-- A user will be able to see his profile.
-- A calendar to display the available slots for particular equipment on its booking page.
+- A user will be able to see his profile & request status.
+- A calendar for the admin to display the available slots for particular equipment.
 - There will be a cost associated with each equipment for different account types.
-- The user is able to see his request status.
+- Add a remark stating the Payment details on the Booking Page.
+- User's Profile should have a Bill record stating the `Paid` and `Due Amount`.
