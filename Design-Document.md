@@ -43,9 +43,9 @@ By default, the Software runs on localhost `127.0.0.1:5000`. The API, `app.py`, 
 The API assumes MySQL user root with no password. This can be changed in `app.py` if the MySQL installation on the machine has a password set for root. 
 
 ## **4. Next Steps**
-- Admin would have the right to change the `RequestStatus` to `Accepted` and book that time slot or `Reschedule` it or `Reject` it.
-- A user will be able to see his profile & request status.
-- A calendar for the admin to display the available slots for particular equipment.
-- There will be a cost associated with each equipment for different account types.
-- Add a remark stating the Payment details on the Booking Page.
-- User's Profile should have a Bill record stating the `Paid` and `Due Amount`.
+- Admin would have the right to change the `RequestStatus` to `Accepted` and book that time slot or `Reschedule` it or `Reject` it. [Nivedit]
+- A user will be able to see his profile & request status. [Yashika: done]
+- A calendar for the admin to display the available slots for particular equipment. [Rishi]
+- There will be a cost associated with each equipment for different account types. [Yashika: done]
+- Add a remark stating the Payment details on the Booking Page. [Yashika: done]
+- User's Profile should have a Bill record stating the `Paid` and `Due Amount`.  [Yashika]
