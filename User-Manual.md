@@ -15,12 +15,14 @@ Once you have the application running, this is the first page you'd see the `Hom
 If you are an existing user, click on `login` on the top right and proceed to enter your registered username (email ID) and password, and click on `submit`.
 #### 1.2.2 Register
 For a new user, click on `register` to create a new account. This will lead you to the registration form, where you also get an option to choose an account type: `Institute`, `Academic` & `other`. Fill in the requested details and click on submit. [Note that only one account would be accepted for one email ID, in order to avoid flooding.]
+
 ![Registration Form](https://github.com/rishi-s8/book-slots/blob/main/static/ss/register.png)
 
 Once registered, you can log in to access the `dashboard`.
 
 ### 1.3 Dashboard
 This is an option available on the top navigation bar. On clicking here, you would see a list of equipment along with their specifications, which can be booked for use as per the availability. The charges associated with a service are mentioned on its respective booking page. In order to book a particular service, simply click on it. This would lead you to a form to send the booking request mentioning your supervisor details and a preferred time slot. [Booking is confirmed **only** when an administrator approves it].
+
 ![Booking Form](https://github.com/rishi-s8/book-slots/blob/main/static/ss/booking.png)
 
 ### 1.4 Calendar
