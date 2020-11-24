@@ -30,9 +30,11 @@ The software is based on python (Flask) and MYSQL DBMS.
 By default, the Software runs on localhost `127.0.0.1:5000`. The API, `app.py`, that runs the application is written in Python and uses the Flask framework. 
 #### Each time we send a request to fetch a particular URL, the API executes the corresponding SQL Queries and renders the mentioned webpage from `templates/` for the user. The user may perform different actions on the webpage that would execute as per the defined functions of the backend, often resulting in adding to or modifying the database `c4dfedBooking`.
 - A user starts on the `HOME` page. Here, he has an option to register as a new user or login as an existing user. On registering he is added to the `users` table. Only 1 registration is allowed with an email address in order to avoid duplicate entries by the same user.
-- Once logged in, he has access to the list of types of equipment available for booking in the C4DFED Lab. He may choose either of those, go to the booking page and send the booking request. 
+- Once logged in, he has access to the list of types of equipment available for booking in the C4DFED Lab. He may choose either of those, go to the booking page and send the booking request, where he can see the charges as well. 
 - Now, the booking request is added to the `Bookings` table with the status `Awaited` which is only accessible to an `admin account`. Additionally, the admin can see the history of all the users. 
-
+- Admin can update the request status by clicking on the `Update` button next to each request. Request can be updated to "Accepted" or "Rejected". Additionally, the admin can reschedule the request by suggesting a new time slot.
+- The user can see his request status on his profile page.
+- Also, a **calendar** has been added to view the booked slots, with the username, time slot, and equipment booked. For privacy concerns, the usernames can only be viewed in admin mode and not in user mode. 
 
 ## **3. Getting Started**
 1. Install `Mysql`.
@@ -46,9 +48,4 @@ By default, the Software runs on localhost `127.0.0.1:5000`. The API, `app.py`, 
 The API assumes MySQL user root with no password. This can be changed in `app.py` if the MySQL installation on the machine has a password set for root. 
 
 ## **4. Next Steps**
-- Admin would have the right to change the `RequestStatus` to `Accepted` and book that time slot or `Reschedule` it or `Reject` it. [Nivedit]
-- A user will be able to see his profile & request status. [Yashika: done]
-- A calendar for the admin to display the available slots for particular equipment. [Rishi]
-- There will be a cost associated with each equipment for different account types. [Yashika: done]
-- Add a remark stating the Payment details on the Booking Page. [Yashika: done]
-- User's Profile should have a Bill record stating the `Paid` and `Due Amount`.  [Yashika]
+- User's Profile should have a Bill record stating the `Paid` and `Due Amount`. [Yashika]
