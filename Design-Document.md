@@ -45,7 +45,4 @@ By default, the Software runs on localhost `127.0.0.1:5000`. The API, `app.py`, 
 6. Visit `localhost`.
 
 ### Note
-The API assumes MySQL user root with no password. This can be changed in `app.py` if the MySQL installation on the machine has a password set for root. 
-
-## **4. Next Steps**
-- User's Profile should have a Bill record stating the `Paid` and `Due Amount`. [Yashika]
+The API assumes MySQL user root with no password. This can be changed in `config.py` if the MySQL installation on the machine has a password set for root. 
