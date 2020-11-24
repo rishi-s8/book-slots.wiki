@@ -1,4 +1,4 @@
-# Installation Guide for User Booking Platform for C4DFED IIT Mandi
+# User Booking Platform for C4DFED IIT Mandi
 
 ## 1. Installing and Running MySQL
 A running MySQL service is required for the application to work. The steps to install and run MySQL for various operating systems are given at [https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/](https://dev.mysql.com/doc/mysql-installation-excerpt/5.7/en/).
