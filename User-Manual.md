@@ -29,7 +29,7 @@ This is an option available on the top navigation bar. On clicking here, you wou
 For choosing a preferred time slot, you might refer to the bookings `calendar` which is available on the navbar, left side. Choosing a slot that is not already booked for that service, would increase the chances of your request being approved.
 
 ### 1.5 Profile
-Again present in the right portion of the navigation bar, a `Profile` button can be used to view your profile, this displays all your previous bookings and the status of your pending requests.
+Again present in the right portion of the navigation bar, a `Profile` button can be used to view your profile, this displays all your previous bookings, the status of your pending requests and payments.
 #### 1.5.1 Requests
 Once you send a request, it stays in the `awaited` state until an administrator approves it. Other possible Request Status: 
 - `Rejected`: Request rejected
@@ -37,5 +37,17 @@ Once you send a request, it stays in the `awaited` state until an administrator 
 - `Rescheduled [Accept/Reject]`: Now, the administrator who is handling your request might reschedule it, according to the availability, deviating from your preferred timings. In that case, you have an option to accept or reject the rescheduled request, as shown in the below screenshot. Your request would be canceled once you choose the `reject` option. 
 ![Profile](https://github.com/rishi-s8/book-slots/blob/main/static/ss/profile.png)
 
+## 2. ADMIN MODE
+The administrator has all access to all the user's features described above, along with some additional privileges which are mentioned as follows:
+### 2.1 Users 
+The navigation bar for an admin account has a few additional buttons. One of them is `users`, which is only visible to the admin. This is used to view the user histories of any of the registered users.
+
+### 2.2 Calendar
+This is the same calendar that the users see, the only difference being that the admin can also see **who** has booked.
+
+### 2.3 Awaiting Requests
+This tab is used to see the requests which are pending approval, clicking on the `update` button corresponding to a request, will read the admin to a page where he can change the status of the request.
+![Awaiting Request](https://github.com/rishi-s8/book-slots/blob/main/static/ss/request.png)
 
 
+For more details on the internals of the software, please refer to the Installation Guide. 
