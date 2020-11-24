@@ -34,7 +34,7 @@ To install them, run `pip3 install -r requirements.txt`. This downloads the libr
 We have provided a dummy database for easy creation of the database and the tables in [c4dfedBooking.sql](https://github.com/rishi-s8/book-slots/blob/main/c4dfedBooking.sql). Import the file by running the following command:
 ```bash
 mysqladmin -u <MYSQL USERNAME> -p create c4dfedBooking
-mysql -u <MYSQL USERNAME> c4dfedBooking < c4dfedBooking.sql
+mysql -u <MYSQL USERNAME> -p c4dfedBooking < c4dfedBooking.sql
 ```
 Enter your own MySQL username in place of `<MYSQL USERNAME>` (default root). You maybe prompted for password.
 
