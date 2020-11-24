@@ -1,0 +1,39 @@
+# User Booking Platform for C4DFED IIT Mandi
+
+Welcome to the booking application, [book-slots](https://github.com/rishi-s8/book-slots/), designed for C4DFED IIT Mandi. This document will walk you through the application user interface. Since many functionalities might differ, we divide this into 2 main parts: 
+- `USER MODE`  
+- `ADMIN MODE`
+
+## 1. USER MODE
+### 1.1 Intended Audience
+Meant for the users who wish to book the services of the lab at nominal charges. 
+
+### 1.2 Getting Started
+Once you have the application running, this is the first page you'd see the `Home` page with a navbar as below:
+![Home Page](https://github.com/rishi-s8/book-slots/blob/main/static/ss/home.png)
+#### 1.2.1 Login
+If you are an existing user, click on `login` on the top right and proceed to enter your registered username (email ID) and password, and click on `submit`.
+#### 1.2.2 Register
+For a new user, click on `register` to create a new account. This will lead you to the registration form, where you also get an option to choose an account type: `Institute`, `Academic` & `other`. Fill in the requested details and click on submit. [Note that only one account would be accepted for one email ID, in order to avoid flooding.]
+![Registration Form](https://github.com/rishi-s8/book-slots/blob/main/static/ss/register.png)
+
+Once registered, you can log in to access the `dashboard`.
+
+### 1.3 Dashboard
+This is an option available on the top navigation bar. On clicking here, you would see a list of equipment along with their specifications, which can be booked for use as per the availability. The charges associated with a service are mentioned on its respective booking page. In order to book a particular service, simply click on it. This would lead you to a form to send the booking request mentioning your supervisor details and a preferred time slot. [Booking is confirmed **only** when an administrator approves it].
+![Booking Form](https://github.com/rishi-s8/book-slots/blob/main/static/ss/booking.png)
+
+### 1.4 Calendar
+For choosing a preferred time slot, you might refer to the bookings `calendar` which is available on the navbar, left side. Choosing a slot that is not already booked for that service, would increase the chances of your request being approved.
+
+### 1.5 Profile
+Again present in the right portion of the navigation bar, a `Profile` button can be used to view your profile, this displays all your previous bookings and the status of your pending requests.
+#### 1.5.1 Requests
+Once you send a request, it stays in the `awaited` state until an administrator approves it. Other possible Request Status: 
+- `Rejected`: Request rejected
+- `Accepted`: Confirmed. [Your request is added to the calendar.]
+- `Rescheduled [Accept/Reject]`: Now, the administrator who is handling your request might reschedule it, according to the availability, deviating from your preferred timings. In that case, you have an option to accept or reject the rescheduled request, as shown in the below screenshot. Your request would be canceled once you choose the `reject` option. 
+![Profile](https://github.com/rishi-s8/book-slots/blob/main/static/ss/profile.png)
+
+
+
