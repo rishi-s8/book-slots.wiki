@@ -50,4 +50,4 @@ This tab is used to see the requests which are pending approval, clicking on the
 ![Awaiting Request](https://github.com/rishi-s8/book-slots/blob/main/static/ss/request.png)
 
 
-For more details on the internals of the software, please refer to the Installation Guide. 
+For more details on the internals of the software, please refer to the [Installation Guide](- [Installation Guide](https://github.com/rishi-s8/book-slots/wiki/Installation-Guide)).
