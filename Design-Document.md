@@ -36,13 +36,7 @@ By default, the Software runs on localhost `127.0.0.1:5000`. The API, `app.py`, 
 - The user can see his request status on his profile page.
 - Also, a **calendar** has been added to view the booked slots, with the username, time slot, and equipment booked. For privacy concerns, the usernames can only be viewed in admin mode and not in user mode. 
 
-## **3. Getting Started**
-1. Install `Mysql`.
-2. Install Requirements : `pip3 install -r requirements.txt`.
-3. Create database: `mysqladmin -u root create c4dfedBooking`.
-4. Import dump : `mysql -u root c4dfedBooking < c4dfedBooking.sql`
-5. Run App: `python3 app.py`.
-6. Visit `localhost`.
+Please refer to the [Installation Guide](https://github.com/rishi-s8/book-slots/wiki/Installation-Guide) for setting up the application.
 
 ### Note
 The API assumes MySQL user root with no password. This can be changed in `config.py` if the MySQL installation on the machine has a password set for root. 
