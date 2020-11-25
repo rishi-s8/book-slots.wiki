@@ -38,7 +38,7 @@ Once you send a request, it stays in the `awaited` state until an administrator 
 ![Profile](https://github.com/rishi-s8/book-slots/blob/main/static/ss/profile.png)
 
 ## 2. ADMIN MODE
-### 2.3 Intended Audience 
+### 2.1 Intended Audience 
 This section is meant for the authoritative people who manage the lending of the services from the C4DFED Lab. The administrator has complete access to all the user's features described above, along with some additional privileges which are mentioned as follows:
 
 ### 2.2 Users 
