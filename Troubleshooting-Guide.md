@@ -20,6 +20,9 @@ There can be multiple reasons for this.
 ### 3.1 MySQL not configured properly
 This can be evident from the server crashing during login, register or other database accesses. Try checking the `config.py` file for the database variables.
 
+### 3.2 MySQL dump not imported
+If there are database related issues, refer to [Import the SQL dump](https://github.com/rishi-s8/book-slots/wiki/Installation-Guide#6-import-the-sql-dump) in the Installation Guide.
+
 ### 3.2 Email not configured properly
 This can be evident from the server crashing during booking or request changes (where the application sends mail). Try checking `config.py` for mail variables. If the problem still persists, your email account may not allow sending emails through scripts. If it is a Google account, enable the "Less Secure App Access". [This issue](https://stackoverflow.com/questions/10147455/how-to-send-an-email-with-gmail-as-provider-using-python/27515833#27515833) may be relevant.
 
