@@ -47,4 +47,5 @@ python3 app.py
 This starts the application. The address and the port (by default [127.0.0.1:5000](127.0.0.1:5000)) is visible in the output of the command. Keep the server running and visit the provided address. You should be able to access the application.
 
 For more details on using the software, please refer to the [User Manual](https://github.com/rishi-s8/book-slots/wiki/User-Manual).
+If you encounter errors while setting up the application, refer to the [Troubleshooting Guide](https://github.com/rishi-s8/book-slots/wiki/Troubleshooting-Guide).
 
