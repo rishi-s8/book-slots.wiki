@@ -28,7 +28,9 @@ All the dependencies have been listed in [requirements.txt](https://github.com/r
 To install them, run `pip3 install -r requirements.txt`. This downloads the libraries from the internet. This may take a few moments depending on the internet connection.
 
 ## 5. Configuration
-[config.py](https://github.com/rishi-s8/book-slots/blob/main/config.py) contains hardcoded (default) values of configuration variables. Modify these based on the system.
+[config.py](https://github.com/rishi-s8/book-slots/blob/main/config.py) contains hardcoded (default) values of configuration variables. Modify these based on the system. The email username and password are required for working of the application.
+
+The email account should allow "Access to Less Secure Apps" to send email. Refer to [this link](https://stackoverflow.com/questions/10147455/how-to-send-an-email-with-gmail-as-provider-using-python/27515833#27515833).
 
 ## 6. Import the SQL dump
 We have provided a dummy database for easy creation of the database and the tables in [c4dfedBooking.sql](https://github.com/rishi-s8/book-slots/blob/main/c4dfedBooking.sql). Import the file by running the following command:
