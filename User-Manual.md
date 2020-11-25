@@ -1,6 +1,6 @@
 # User Booking Platform for C4DFED IIT Mandi
 
-Welcome to the booking application, [book-slots](https://github.com/rishi-s8/book-slots/), designed for C4DFED IIT Mandi. This document will walk you through the application user interface. Since many functionalities might differ, we divide this into 2 main parts: 
+Welcome to the booking application, [book-slots](https://github.com/rishi-s8/book-slots/), designed for C4DFED IIT Mandi. This document will walk you through the application user interface, assuming you have already installed the software following the instructions as described in the [Installation Guide](https://github.com/rishi-s8/book-slots/wiki/Installation-Guide). Since many functionalities might differ, we divide this into 2 main parts: 
 - `USER MODE`  
 - `ADMIN MODE`
 
@@ -38,14 +38,16 @@ Once you send a request, it stays in the `awaited` state until an administrator 
 ![Profile](https://github.com/rishi-s8/book-slots/blob/main/static/ss/profile.png)
 
 ## 2. ADMIN MODE
-The administrator has all access to all the user's features described above, along with some additional privileges which are mentioned as follows:
-### 2.1 Users 
+### 2.3 Intended Audience 
+This section is meant for the authoritative people who manage the lending of the services from the C4DFED Lab. The administrator has complete access to all the user's features described above, along with some additional privileges which are mentioned as follows:
+
+### 2.2 Users 
 The navigation bar for an admin account has a few additional buttons. One of them is `users`, which is only visible to the admin. This is used to view the user histories of any of the registered users.
 
-### 2.2 Calendar
+### 2.3 Calendar
 This is the same calendar that the users see, the only difference being that the admin can also see **who** has booked.
 
-### 2.3 Awaiting Requests
+### 2.4 Awaiting Requests
 This tab is used to see the requests which are pending approval, clicking on the `update` button corresponding to a request, will read the admin to a page where he can change the status of the request.
 ![Awaiting Request](https://github.com/rishi-s8/book-slots/blob/main/static/ss/request.png)
 
