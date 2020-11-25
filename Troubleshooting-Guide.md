@@ -20,7 +20,7 @@ There can be multiple reasons for this.
 ### 3.1 MySQL not configured properly
 This can be evident from the server crashing during login, register or other database accesses. Try checking the `config.py` file for the database variables.
 
-### 3.3 Email not configured properly
+### 3.2 Email not configured properly
 This can be evident from the server crashing during booking or request changes (where the application sends mail). Try checking `config.py` for mail variables. If the problem still persists, your email account may not allow sending emails through scripts. If it is a Google account, enable the "Less Secure App Access". [This issue](https://stackoverflow.com/questions/10147455/how-to-send-an-email-with-gmail-as-provider-using-python/27515833#27515833) may be relevant.
 
 If some problem still persists, create an issue on the Github repository. We will look into it.
