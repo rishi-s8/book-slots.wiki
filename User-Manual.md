@@ -52,4 +52,4 @@ This tab is used to see the requests which are pending approval, clicking on the
 ![Awaiting Request](https://github.com/rishi-s8/book-slots/blob/main/static/ss/request.png)
 
 
-For more details on contributing to the software as a developer, please refer to the Developer's Guide.
+For any further queries, please create an issue on the Github repository.
