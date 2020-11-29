@@ -61,7 +61,11 @@ A confirmation mail is sent to the user's registered email ID as well as his sup
 - Admin updates the request status.
 - User accepts a reschedule if there is any.
 
-![Sample Mail - User](https://github.com/rishi-s8/book-slots/blob/main/static/ss/mail-user.jpeg) ![Sample Mail - Supervisor](https://github.com/rishi-s8/book-slots/blob/main/static/ss/mail-supervisor-jpeg)
+Here's an example mail sent when the booking is `accepted`.
+<p float="left">
+  <img src="https://github.com/rishi-s8/book-slots/blob/main/static/ss/mail-user.jpeg" alt="Sample Mail - User" width="20%" />&emsp;&emsp;
+  <img src="https://github.com/rishi-s8/book-slots/blob/main/static/ss/mail-supervisor.jpeg" alt="Sample Mail - Supervisor" width="20%" />
+</p>
 
 
 For any further queries, please create an issue on the Github repository.
