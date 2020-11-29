@@ -35,6 +35,8 @@ Once you send a request, it stays in the `awaited` state until an administrator 
 - `Rejected`: Request rejected
 - `Accepted`: Confirmed. [Your request is added to the calendar.]
 - `Rescheduled [Accept/Reject]`: Now, the administrator who is handling your request might reschedule it, according to the availability, deviating from your preferred timings. In that case, you have an option to accept or reject the rescheduled request, as shown in the below screenshot. Your request would be canceled once you choose the `reject` option. 
+#### 1.5.2 Payments
+Here, the user can also check the `outstanding amount` and `Payment Status` for each of his bookings.
 ![Profile](https://github.com/rishi-s8/book-slots/blob/main/static/ss/profile.png)
 
 ## 2. ADMIN MODE
@@ -42,7 +44,9 @@ Once you send a request, it stays in the `awaited` state until an administrator 
 This section is meant for the authoritative people who manage the lending of the services from the C4DFED Lab. The administrator has complete access to all the user's features described above, along with some additional privileges which are mentioned as follows:
 
 ### 2.2 Users 
-The navigation bar for an admin account has a few additional buttons. One of them is `users`, which is only visible to the admin. This is used to view the user histories of any of the registered users.
+The navigation bar for an admin account has a few additional buttons. One of them is `users`, which is only visible to the admin. This is used to view the user histories of any of the registered users. Here, the admin has an option to mark a request as `paid`.
+
+![History](https://github.com/rishi-s8/book-slots/blob/main/static/ss/history.png)
 
 ### 2.3 Calendar
 This is the same calendar that the users see, the only difference being that the admin can also see **who** has booked.
@@ -50,6 +54,14 @@ This is the same calendar that the users see, the only difference being that the
 ### 2.4 Awaiting Requests
 This tab is used to see the requests which are pending approval, clicking on the `update` button corresponding to a request, will read the admin to a page where he can change the status of the request.
 ![Awaiting Request](https://github.com/rishi-s8/book-slots/blob/main/static/ss/request.png)
+
+## Confirmation Mails
+A confirmation mail is sent to the user's registered email ID as well as his supervisor's email ID, whenever either of the following events occurs:
+- User sends a new booking request. 
+- Admin updates the request status.
+- User accepts a reschedule if there is any.
+
+![Sample Mail - User](https://github.com/rishi-s8/book-slots/blob/main/static/ss/mail-user.jpeg) ![Sample Mail - Supervisor](https://github.com/rishi-s8/book-slots/blob/main/static/ss/mail-supervisor-jpeg)
 
 
 For any further queries, please create an issue on the Github repository.
